@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #ffe1e7;
+    margin: 0;
+}
+
+header {
+    padding: 20px 0;
+}
+
+
+.lista {
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+
+    padding: 20px;
+    max-width: 400px;
+    margin: auto;
+}
+
+.item {
+    background: white;
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
